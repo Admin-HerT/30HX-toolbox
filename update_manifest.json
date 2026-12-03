@@ -1,20 +1,20 @@
 {
-  "latestVersion": "5.0.36",
-  "releaseDate": "2026-12-03",
-  "releaseNotes": "自研 EFI 产品化：Gen2 x16 双方案（U盘/ESP）、双引擎、看门狗可选，真机端到端验证",
-  "packageUrl": "https://gitee.com/adminhert/30-hx-toolbox/releases/download/v5.0.36/30HX_toolbox_v5.0.36.zip",
-  "packageSha256": "A048842FE4290C949F3DC8F86323336DF50CF679C6DDC117B1E04DC312217525",
-  "packageSizeBytes": 74816682,
+  "latestVersion": "5.0.37",
+  "releaseDate": "2026-12-04",
+  "releaseNotes": "自研 EFI 设备能力分级：P104/P102/P106-090 走宽度+速度，P106-100 走仅速度安全路径；修正设备 ID 标注",
+  "packageUrl": "https://gitee.com/adminhert/30-hx-toolbox/releases/download/v5.0.37/30HX_toolbox_v5.0.37.zip",
+  "packageSha256": "110DAE6187A867107056537A907AAA6C27A74490362F649CE406D43F6B590DCA",
+  "packageSizeBytes": 74817257,
   "forceUpdate": false,
   "downloadSources": [
     {
       "name": "Gitee",
-      "url": "https://gitee.com/adminhert/30-hx-toolbox/releases/download/v5.0.36/30HX_toolbox_v5.0.36.zip",
+      "url": "https://gitee.com/adminhert/30-hx-toolbox/releases/download/v5.0.37/30HX_toolbox_v5.0.37.zip",
       "type": "auto"
     },
     {
       "name": "GitHub",
-      "url": "https://github.com/Admin-HerT/30HX-toolbox/releases/download/v5.0.36/30HX_toolbox_v5.0.36.zip",
+      "url": "https://github.com/Admin-HerT/30HX-toolbox/releases/download/v5.0.37/30HX_toolbox_v5.0.37.zip",
       "type": "auto"
     }
   ],
