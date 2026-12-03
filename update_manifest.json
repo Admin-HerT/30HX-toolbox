@@ -1,20 +1,20 @@
 {
-  "latestVersion": "5.0.34",
-  "releaseDate": "2026-11-26",
-  "releaseNotes": "在线更新健壮性增强：多源自动切换、断点续传、备用清单",
-  "packageUrl": "https://gitee.com/adminhert/30-hx-toolbox/releases/download/v5.0.34/30HX_toolbox_v5.0.34.zip",
-  "packageSha256": "47AD7109686549E2D66EBC2918833C86B872FE7636AC162963C3F147AC2259E2",
-  "packageSizeBytes": 74441364,
+  "latestVersion": "5.0.36",
+  "releaseDate": "2026-12-03",
+  "releaseNotes": "自研 EFI 产品化：Gen2 x16 双方案（U盘/ESP）、双引擎、看门狗可选，真机端到端验证",
+  "packageUrl": "https://gitee.com/adminhert/30-hx-toolbox/releases/download/v5.0.36/30HX_toolbox_v5.0.36.zip",
+  "packageSha256": "A048842FE4290C949F3DC8F86323336DF50CF679C6DDC117B1E04DC312217525",
+  "packageSizeBytes": 74816682,
   "forceUpdate": false,
   "downloadSources": [
     {
       "name": "Gitee",
-      "url": "https://gitee.com/adminhert/30-hx-toolbox/releases/download/v5.0.34/30HX_toolbox_v5.0.34.zip",
+      "url": "https://gitee.com/adminhert/30-hx-toolbox/releases/download/v5.0.36/30HX_toolbox_v5.0.36.zip",
       "type": "auto"
     },
     {
       "name": "GitHub",
-      "url": "https://github.com/Admin-HerT/30HX-toolbox/releases/download/v5.0.34/30HX_toolbox_v5.0.34.zip",
+      "url": "https://github.com/Admin-HerT/30HX-toolbox/releases/download/v5.0.36/30HX_toolbox_v5.0.36.zip",
       "type": "auto"
     }
   ],
