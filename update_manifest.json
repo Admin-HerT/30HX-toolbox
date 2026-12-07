@@ -1,20 +1,20 @@
 {
-  "latestVersion": "5.0.37",
-  "releaseDate": "2026-12-04",
-  "releaseNotes": "自研 EFI 设备能力分级：P104/P102/P106-090 走宽度+速度，P106-100 走仅速度安全路径；修正设备 ID 标注",
-  "packageUrl": "https://gitee.com/adminhert/30-hx-toolbox/releases/download/v5.0.37/30HX_toolbox_v5.0.37.zip",
-  "packageSha256": "110DAE6187A867107056537A907AAA6C27A74490362F649CE406D43F6B590DCA",
-  "packageSizeBytes": 74817257,
+  "latestVersion": "5.0.38",
+  "releaseDate": "2026-12-08",
+  "releaseNotes": "设备预检补充硬件明细（厂商/子系统/修订/显存/角色/位置），新增物理通路诊断（耦合电容/插槽/走线判断与检查提醒），部署/卸载健壮性增强",
+  "packageUrl": "https://gitee.com/adminhert/30-hx-toolbox/releases/download/v5.0.38/30HX_toolbox_v5.0.38.zip",
+  "packageSha256": "C67F530710D8497BE1167508AE565EBC7A036AE8EC18A49D1A40E17D9DE6192C",
+  "packageSizeBytes": 74823495,
   "forceUpdate": false,
   "downloadSources": [
     {
       "name": "Gitee",
-      "url": "https://gitee.com/adminhert/30-hx-toolbox/releases/download/v5.0.37/30HX_toolbox_v5.0.37.zip",
+      "url": "https://gitee.com/adminhert/30-hx-toolbox/releases/download/v5.0.38/30HX_toolbox_v5.0.38.zip",
       "type": "auto"
     },
     {
       "name": "GitHub",
-      "url": "https://github.com/Admin-HerT/30HX-toolbox/releases/download/v5.0.37/30HX_toolbox_v5.0.37.zip",
+      "url": "https://github.com/Admin-HerT/30HX-toolbox/releases/download/v5.0.38/30HX_toolbox_v5.0.38.zip",
       "type": "auto"
     }
   ],
