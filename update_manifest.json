@@ -1,10 +1,10 @@
 {
   "latestVersion": "5.0.38",
-  "releaseDate": "2026-12-08",
-  "releaseNotes": "设备预检补充硬件明细（厂商/子系统/修订/显存/角色/位置），新增物理通路诊断（耦合电容/插槽/走线判断与检查提醒），部署/卸载健壮性增强",
+  "releaseDate": "2026-12-09",
+  "releaseNotes": "设备预检补充硬件明细，新增物理通路诊断（耦合电容/插槽/走线），修正Gen2校验口径（MRRS作为优化项不再误报未完全解锁），部署/卸载健壮性增强",
   "packageUrl": "https://gitee.com/adminhert/30-hx-toolbox/releases/download/v5.0.38/30HX_toolbox_v5.0.38.zip",
-  "packageSha256": "C67F530710D8497BE1167508AE565EBC7A036AE8EC18A49D1A40E17D9DE6192C",
-  "packageSizeBytes": 74823495,
+  "packageSha256": "45ED425DE4FAD900BB42F62437D3EA0F5B0162E568F3320B348549F413286A19",
+  "packageSizeBytes": 74823594,
   "forceUpdate": false,
   "downloadSources": [
     {
