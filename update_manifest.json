@@ -1,24 +1,29 @@
 {
-  "latestVersion": "5.0.38",
-  "releaseDate": "2026-12-09",
-  "releaseNotes": "设备预检补充硬件明细，新增物理通路诊断（耦合电容/插槽/走线），修正Gen2校验口径（MRRS作为优化项不再误报未完全解锁），部署/卸载健壮性增强",
-  "packageUrl": "https://gitee.com/adminhert/30-hx-toolbox/releases/download/v5.0.38/30HX_toolbox_v5.0.38.zip",
-  "packageSha256": "45ED425DE4FAD900BB42F62437D3EA0F5B0162E568F3320B348549F413286A19",
-  "packageSizeBytes": 74823594,
+  "latestVersion": "5.0.39",
+  "releaseDate": "2026-12-19",
+  "releaseNotes": "X16页新增Pascal/Turing架构分级，30HX/40HX免U盘解锁产品化（仅走新EFI部署ESP），说明进系统约10分钟稳定Gen2，配套EFI升级v1.2",
+  "packageUrl": "https://gitee.com/adminhert/30-hx-toolbox/releases/download/v5.0.39/30HX_toolbox_v5.0.39.zip",
+  "packageSha256": "494A3CE85A0C03D09E70ED40E25D47C6D1D86C1C7D43E66DD8E321321E02EC8D",
+  "packageSizeBytes": 74722301,
   "forceUpdate": false,
   "downloadSources": [
     {
       "name": "Gitee",
-      "url": "https://gitee.com/adminhert/30-hx-toolbox/releases/download/v5.0.38/30HX_toolbox_v5.0.38.zip",
+      "url": "https://gitee.com/adminhert/30-hx-toolbox/releases/download/v5.0.39/30HX_toolbox_v5.0.39.zip",
       "type": "auto"
     },
     {
       "name": "GitHub",
-      "url": "https://github.com/Admin-HerT/30HX-toolbox/releases/download/v5.0.38/30HX_toolbox_v5.0.38.zip",
+      "url": "https://github.com/Admin-HerT/30HX-toolbox/releases/download/v5.0.39/30HX_toolbox_v5.0.39.zip",
       "type": "auto"
     }
   ],
   "manualMirrors": [
+    {
+      "name": "Gitee发行版",
+      "url": "https://gitee.com/adminhert/30-hx-toolbox/releases/tag/v5.0.39",
+      "extra": "浏览器登录后下载"
+    },
     {
       "name": "百度网盘",
       "url": "https://pan.baidu.com/s/1ZnGD-uItK6p98SDqZqLw-Q?pwd=HerT",
