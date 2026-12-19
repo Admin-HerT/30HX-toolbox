@@ -1,27 +1,27 @@
 {
-  "latestVersion": "5.0.39",
-  "releaseDate": "2026-12-19",
-  "releaseNotes": "X16页新增Pascal/Turing架构分级，30HX/40HX免U盘解锁产品化（仅走新EFI部署ESP），说明进系统约10分钟稳定Gen2，配套EFI升级v1.2",
-  "packageUrl": "https://gitee.com/adminhert/30-hx-toolbox/releases/download/v5.0.39/30HX_toolbox_v5.0.39.zip",
-  "packageSha256": "494A3CE85A0C03D09E70ED40E25D47C6D1D86C1C7D43E66DD8E321321E02EC8D",
-  "packageSizeBytes": 74722301,
+  "latestVersion": "5.0.40",
+  "releaseDate": "2026-12-20",
+  "releaseNotes": "修复硬件加速下WPF整窗白屏：新增RenderManager用EnumDisplayDevices可靠识别主显示，自动软件渲染；配置页新增渲染模式三选一（自动/硬件/软件），新增--software-render命令行自救，软件渲染2D界面无体感差异",
+  "packageUrl": "https://gitee.com/adminhert/30-hx-toolbox/releases/download/v5.0.40/30HX_toolbox_v5.0.40.zip",
+  "packageSha256": "782DDA15E5096C7D142E8B93989E5EEF3D1F64F741486FC176D763282E162613",
+  "packageSizeBytes": 74830966,
   "forceUpdate": false,
   "downloadSources": [
     {
       "name": "Gitee",
-      "url": "https://gitee.com/adminhert/30-hx-toolbox/releases/download/v5.0.39/30HX_toolbox_v5.0.39.zip",
+      "url": "https://gitee.com/adminhert/30-hx-toolbox/releases/download/v5.0.40/30HX_toolbox_v5.0.40.zip",
       "type": "auto"
     },
     {
       "name": "GitHub",
-      "url": "https://github.com/Admin-HerT/30HX-toolbox/releases/download/v5.0.39/30HX_toolbox_v5.0.39.zip",
+      "url": "https://github.com/Admin-HerT/30HX-toolbox/releases/download/v5.0.40/30HX_toolbox_v5.0.40.zip",
       "type": "auto"
     }
   ],
   "manualMirrors": [
     {
       "name": "Gitee发行版",
-      "url": "https://gitee.com/adminhert/30-hx-toolbox/releases/tag/v5.0.39",
+      "url": "https://gitee.com/adminhert/30-hx-toolbox/releases/tag/v5.0.40",
       "extra": "浏览器登录后下载"
     },
     {
