@@ -1,27 +1,27 @@
 {
-  "latestVersion": "5.0.40",
-  "releaseDate": "2026-12-20",
-  "releaseNotes": "修复硬件加速下WPF整窗白屏：新增RenderManager用EnumDisplayDevices可靠识别主显示，自动软件渲染；配置页新增渲染模式三选一（自动/硬件/软件），新增--software-render命令行自救，软件渲染2D界面无体感差异",
-  "packageUrl": "https://gitee.com/adminhert/30-hx-toolbox/releases/download/v5.0.40/30HX_toolbox_v5.0.40.zip",
-  "packageSha256": "782DDA15E5096C7D142E8B93989E5EEF3D1F64F741486FC176D763282E162613",
-  "packageSizeBytes": 74830966,
+  "latestVersion": "5.0.41",
+  "releaseDate": "2026-12-24",
+  "releaseNotes": "v5.0.41修复版：跨平台兼容升级——运行时结构验证+未知平台知情放行+本地信任表自学+一键回传指纹，不再因控制器签名未见过被硬拦；修复Gen2重训成功率低(约36%)、EFI部署CLIXML污染、平台签名口径不一致、睡眠唤醒后卡Gen1；新增宽度掉速手动恢复提示",
+  "packageUrl": "https://gitee.com/adminhert/30-hx-toolbox/releases/download/v5.0.41/30HX_toolbox_v5.0.41.zip",
+  "packageSha256": "67722F2BDF43292984873B1FD3363921B20F1CE4E47AA0A590F2E15DEABF8A94",
+  "packageSizeBytes": 74838560,
   "forceUpdate": false,
   "downloadSources": [
     {
       "name": "Gitee",
-      "url": "https://gitee.com/adminhert/30-hx-toolbox/releases/download/v5.0.40/30HX_toolbox_v5.0.40.zip",
+      "url": "https://gitee.com/adminhert/30-hx-toolbox/releases/download/v5.0.41/30HX_toolbox_v5.0.41.zip",
       "type": "auto"
     },
     {
       "name": "GitHub",
-      "url": "https://github.com/Admin-HerT/30HX-toolbox/releases/download/v5.0.40/30HX_toolbox_v5.0.40.zip",
+      "url": "https://github.com/Admin-HerT/30HX-toolbox/releases/download/v5.0.41/30HX_toolbox_v5.0.41.zip",
       "type": "auto"
     }
   ],
   "manualMirrors": [
     {
       "name": "Gitee发行版",
-      "url": "https://gitee.com/adminhert/30-hx-toolbox/releases/tag/v5.0.40",
+      "url": "https://gitee.com/adminhert/30-hx-toolbox/releases/tag/v5.0.41",
       "extra": "浏览器登录后下载"
     },
     {
