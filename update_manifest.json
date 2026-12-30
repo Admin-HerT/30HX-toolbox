@@ -1,33 +1,28 @@
 {
-  "latestVersion": "5.0.41",
-  "releaseDate": "2026-12-24",
-  "releaseNotes": "v5.0.41修复版：跨平台兼容升级——运行时结构验证+未知平台知情放行+本地信任表自学+一键回传指纹，不再因控制器签名未见过被硬拦；修复Gen2重训成功率低(约36%)、EFI部署CLIXML污染、平台签名口径不一致、睡眠唤醒后卡Gen1；新增宽度掉速手动恢复提示",
-  "packageUrl": "https://gitee.com/adminhert/30-hx-toolbox/releases/download/v5.0.41/30HX_toolbox_v5.0.41.zip",
-  "packageSha256": "67722F2BDF43292984873B1FD3363921B20F1CE4E47AA0A590F2E15DEABF8A94",
-  "packageSizeBytes": 74838560,
+  "latestVersion": "5.0.43",
+  "releaseDate": "2026-12-31",
+  "releaseNotes": "v5.0.43修复版：修复两个重启后状态未保持问题——卸载驻留驱动联动停后台进程/删计划任务/强制禁用，重启不再自动恢复，含STOP_PENDING卡死处理与System32文件清理；防掉速备份改到ProgramData稳定路径、还原逐项读回确认、显卡编号漂移兜底",
+  "packageUrl": "https://gitee.com/adminhert/30-hx-toolbox/releases/download/v5.0.43/30HX_toolbox_v5.0.43.zip",
+  "packageSha256": "278BA904B327202B11F718A8E94F2956CF14CD97F661B268EAAD54B95B09EF6C",
+  "packageSizeBytes": 91977569,
   "forceUpdate": false,
   "downloadSources": [
     {
       "name": "Gitee",
-      "url": "https://gitee.com/adminhert/30-hx-toolbox/releases/download/v5.0.41/30HX_toolbox_v5.0.41.zip",
+      "url": "https://gitee.com/adminhert/30-hx-toolbox/releases/download/v5.0.43/30HX_toolbox_v5.0.43.zip",
       "type": "auto"
     },
     {
       "name": "GitHub",
-      "url": "https://github.com/Admin-HerT/30HX-toolbox/releases/download/v5.0.41/30HX_toolbox_v5.0.41.zip",
+      "url": "https://github.com/Admin-HerT/30HX-toolbox/releases/download/v5.0.43/30HX_toolbox_v5.0.43.zip",
       "type": "auto"
     }
   ],
   "manualMirrors": [
     {
       "name": "Gitee发行版",
-      "url": "https://gitee.com/adminhert/30-hx-toolbox/releases/tag/v5.0.41",
+      "url": "https://gitee.com/adminhert/30-hx-toolbox/releases/tag/v5.0.43",
       "extra": "浏览器登录后下载"
-    },
-    {
-      "name": "百度网盘",
-      "url": "https://pan.baidu.com/s/1ZnGD-uItK6p98SDqZqLw-Q?pwd=HerT",
-      "extra": "提取码：HerT"
     }
   ]
 }
