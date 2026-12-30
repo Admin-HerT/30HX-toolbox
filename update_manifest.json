@@ -1,0 +1,28 @@
+{
+    "latestVersion":  "5.0.43",
+    "releaseDate":  "2026-12-31",
+    "releaseNotes":  "v5.0.43修复版（同版本重发）：修复「30HX解锁3.0」中文系统 bcdedit 描述/路径/设备解析与回滚路径兜底、启动项写后读回校验、系统命令统一 System32 全路径；并保留 v5.0.43 两项重启残留修复",
+    "packageUrl":  "https://gitee.com/adminhert/30-hx-toolbox/releases/download/v5.0.43/30HX_toolbox_v5.0.43.zip",
+    "packageSha256":  "29E61DCCED870C5B8CA16271ABBB0100A29FCC7E69E3DB5954A83C86FC71AC2B",
+    "packageSizeBytes":  91765309,
+    "forceUpdate":  false,
+    "downloadSources":  [
+                            {
+                                "name":  "Gitee",
+                                "url":  "https://gitee.com/adminhert/30-hx-toolbox/releases/download/v5.0.43/30HX_toolbox_v5.0.43.zip",
+                                "type":  "auto"
+                            },
+                            {
+                                "name":  "GitHub",
+                                "url":  "https://github.com/Admin-HerT/30HX-toolbox/releases/download/v5.0.43/30HX_toolbox_v5.0.43.zip",
+                                "type":  "auto"
+                            }
+                        ],
+    "manualMirrors":  [
+                          {
+                              "name":  "Gitee发行版",
+                              "url":  "https://gitee.com/adminhert/30-hx-toolbox/releases/tag/v5.0.43",
+                              "extra":  "浏览器登录后下载"
+                          }
+                      ]
+}
